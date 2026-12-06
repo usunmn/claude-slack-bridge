@@ -1,0 +1,10 @@
+# local settings and state (never commit)
+config.json
+threads.json
+threads.tmp
+logs/
+.env
+__pycache__/
+*.pyc
+# local, project-specific helpers
+report_post.py

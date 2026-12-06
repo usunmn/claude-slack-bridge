@@ -1,0 +1,13 @@
+{
+  "bot_name": "Claude",
+  "owner_ids": ["U0123456789"],
+  "bot_token_env": "SLACK_BOT_TOKEN",
+  "app_token_env": "SLACK_APP_TOKEN",
+  "timeout_sec": 900,
+  "max_parallel": 3,
+  "extra_prompt": "",
+  "channels": {
+    "C0123456789": { "name": "my-project", "cwd": "/path/to/my-project", "access": "read" },
+    "C9876543210": { "name": "another-project", "cwd": "/path/to/another-project", "access": "edit" }
+  }
+}
